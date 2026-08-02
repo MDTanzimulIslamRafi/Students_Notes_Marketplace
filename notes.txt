@@ -1,0 +1,4 @@
+CSE|structured programming |C programming |100.00
+CSE|Structured Programming |C Programing |100.00
+BBA|BBA1290|bba ki |544.00
+CSE|CSE4444|CSE KI|999.00

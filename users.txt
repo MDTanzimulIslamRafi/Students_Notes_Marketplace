@@ -1,0 +1,4 @@
+Araf|araf@gmail.com|CSE|123456
+rafi |rafi@gmail.com|CSE|1212
+am am am am |amamamam@gmail.com|BBA|1111
+asdf|asdf@gmail.com|CSE|4444
